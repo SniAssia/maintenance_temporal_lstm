@@ -1,0 +1,53 @@
+{
+  "selected": "lstm_mild",
+  "parameters": {
+    "data": "data",
+    "cache": "/Users/mac/Desktop/maintenance_temporal_lstm/results_temporal_lstm_v3/consolidated.csv.gz",
+    "output": "results_stable_classifier_v2",
+    "embedding_cache": "/Users/mac/Desktop/maintenance_temporal_lstm/embedding_cache",
+    "encoder": "minilm",
+    "dimensions": 32,
+    "threads": 4,
+    "cutoffs": [
+      "2026-06-16",
+      "2026-09-02",
+      "2026-09-22"
+    ],
+    "bounds": [
+      2.0,
+      10.0
+    ],
+    "min_class_rows": 100,
+    "batch_size": 256,
+    "balance_strength": 0.5,
+    "pretrain_epochs": 30,
+    "epochs": 20,
+    "classifier_epochs": 30,
+    "freeze_epochs": 3,
+    "patience": 6,
+    "lr": 0.001,
+    "specialist_lr": 0.0003,
+    "weight_decay": 0.0001,
+    "dropout": 0.15,
+    "hidden": 64,
+    "weeks": 8,
+    "history_mode": "train_only",
+    "seed": 42,
+    "arms": [
+      "lstm"
+    ],
+    "split_manifest": "stable_manifest.csv.gz",
+    "classifier_only": true,
+    "classifier_loss": "multiclass",
+    "gate_variants": [
+      "natural",
+      "mild",
+      "balanced",
+      "ordinal_natural",
+      "ordinal_balanced"
+    ],
+    "evaluate_test": false
+  },
+  "selection": "validation macro F1",
+  "test_evaluated": false
+}

@@ -1,0 +1,6 @@
+Four tests passed (exit code 0).
+test_frozen_excludes_same_eval_period
+test_full_smoke (static, stats, lstm; 15 checkpoints)
+test_history_no_future
+test_models_and_copy
+Synthetic fixture, offline LSA. No real dataset accuracy or MiniLM/macOS runtime verification.

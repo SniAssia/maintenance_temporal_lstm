@@ -1,0 +1,19 @@
+[
+  {
+    "row_id":"KS02|NEW001|0010",
+    "division":"KS02",
+    "ot":"NEW001",
+    "operation":"0010",
+    "query_day":"2026-12-17",
+    "predicted_work_h":5.1843497639,
+    "predicted_class":"medium",
+    "short_probability":0.152970284,
+    "short_expert_h":2.0,
+    "medium_probability":0.8111884796,
+    "medium_expert_h":5.5366854668,
+    "long_probability":0.0358412364,
+    "long_expert_h":10.8007917404,
+    "observed_center_weeks":7,
+    "observed_division_weeks":8
+  }
+]

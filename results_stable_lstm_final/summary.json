@@ -1,0 +1,202 @@
+{
+  "selected": {
+    "arm": "lstm",
+    "method": "soft",
+    "score": 33.65586847890124,
+    "macro_band_wape_pct": 34.029451294143286,
+    "n": 11757,
+    "mae": 1.0818049749328968,
+    "rmse": 4.442557231436441,
+    "median_ae": 0.07206928425563319,
+    "wape_pct": 33.282285663659195,
+    "mape_pct": 29.066776664270776,
+    "median_ape_pct": 6.493804174651936,
+    "bias": -0.05213343846640133,
+    "actual_mean": 3.2503926739446136,
+    "predicted_mean": 3.198259235478212,
+    "actual_median": 1.0,
+    "predicted_median": 1.045283215151486,
+    "actual_total": 38214.86666756682,
+    "predicted_total": 37601.93383151734,
+    "r2": 0.5631546879434985,
+    "within_10_pct": 58.314195798247844,
+    "within_20_pct": 71.79552606957557,
+    "within_30_pct": 79.51858467296078,
+    "within_tolerance_pct": 77.09449689546653,
+    "under_pct": 33.129199625754865,
+    "over_pct": 66.87080037424514
+  },
+  "cutoffs": [
+    "2026-06-16",
+    "2026-09-02",
+    "2026-09-22"
+  ],
+  "training_class_counts": [
+    34559,
+    11930,
+    3729
+  ],
+  "history_mode": "train_only",
+  "history_weeks": 8,
+  "history_names": [
+    "log_operations",
+    "log_orders",
+    "log_mean_work",
+    "log_median_work",
+    "short_fraction",
+    "medium_fraction",
+    "long_fraction",
+    "log_ops_per_order",
+    "log_mean_team",
+    "observed"
+  ],
+  "config": {
+    "sizes": [
+      4,
+      73,
+      6,
+      11,
+      4,
+      28,
+      11,
+      61,
+      28,
+      131
+    ],
+    "numeric_dim": 152,
+    "semantic_dims": [
+      384,
+      384,
+      384
+    ],
+    "weeks": 8,
+    "history_dim": 20,
+    "dropout": 0.15,
+    "hidden": 64
+  },
+  "embedding": {
+    "description": {
+      "schema": 1,
+      "kind": "minilm",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "mode": "description",
+      "max_seq_length": 128,
+      "normalization": "l2",
+      "versions": {
+        "sentence-transformers": "2.7.0",
+        "transformers": "4.40.2",
+        "torch": "2.2.2",
+        "scikit-learn": "1.10.0"
+      },
+      "texts_sha256": "80925d589a85e3a8f5b2339dc0406296ee9ffb4fc41e377637755f4a97d7afe4",
+      "unique_count": 11179,
+      "requested_dimensions": 32,
+      "cache_key": "274d8d901f418b7196e47fbf18ca069f4efc11845009519474dd147c444f8e2b",
+      "cache_hit": true,
+      "dimensions": 384,
+      "rows": 77574
+    },
+    "order": {
+      "schema": 1,
+      "kind": "minilm",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "mode": "order",
+      "max_seq_length": 128,
+      "normalization": "l2",
+      "versions": {
+        "sentence-transformers": "2.7.0",
+        "transformers": "4.40.2",
+        "torch": "2.2.2",
+        "scikit-learn": "1.10.0"
+      },
+      "texts_sha256": "395805c1412623000012c407227a88727a4a51470d954964cc4486d8518082d5",
+      "unique_count": 10307,
+      "requested_dimensions": 32,
+      "cache_key": "4addaa5351e22b63f7a4b1da4133f9b43d56889c44fb9cd63146ed88a529ca66",
+      "cache_hit": true,
+      "dimensions": 384,
+      "rows": 77574
+    },
+    "technical_context": {
+      "schema": 1,
+      "kind": "minilm",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "mode": "technical_context",
+      "max_seq_length": 128,
+      "normalization": "l2",
+      "versions": {
+        "sentence-transformers": "2.7.0",
+        "transformers": "4.40.2",
+        "torch": "2.2.2",
+        "scikit-learn": "1.10.0"
+      },
+      "texts_sha256": "22e047275bdf7a9fe9fde3a5cc58d2a60bf45294c177504f2aa0b97d78a3f651",
+      "unique_count": 7121,
+      "requested_dimensions": 32,
+      "cache_key": "0ff60f500a294a3b33074b18c4e70d8489ccb644b7ec5f8fbd105b50d03ebf21",
+      "cache_hit": true,
+      "dimensions": 384,
+      "rows": 77574
+    }
+  },
+  "parameters": {
+    "data": "data",
+    "cache": "/Users/mac/Desktop/maintenance_temporal_lstm/results_temporal_lstm_v3/consolidated.csv.gz",
+    "output": "results_stable_lstm_final",
+    "embedding_cache": "/Users/mac/Desktop/maintenance_temporal_lstm/embedding_cache",
+    "encoder": "minilm",
+    "dimensions": 32,
+    "threads": 4,
+    "cutoffs": [
+      "2026-06-16",
+      "2026-09-02",
+      "2026-09-22"
+    ],
+    "bounds": [
+      2.0,
+      10.0
+    ],
+    "min_class_rows": 100,
+    "batch_size": 256,
+    "balance_strength": 0.25,
+    "pretrain_epochs": 30,
+    "epochs": 20,
+    "classifier_epochs": 30,
+    "freeze_epochs": 3,
+    "patience": 6,
+    "lr": 0.001,
+    "specialist_lr": 0.0003,
+    "weight_decay": 0.0001,
+    "dropout": 0.15,
+    "hidden": 64,
+    "weeks": 8,
+    "history_mode": "train_only",
+    "seed": 42,
+    "arms": [
+      "lstm"
+    ],
+    "split_manifest": "stable_manifest.csv.gz",
+    "classifier_only": false,
+    "classifier_loss": "multiclass",
+    "gate_variants": [
+      "natural",
+      "mild",
+      "balanced",
+      "ordinal_natural",
+      "ordinal_balanced"
+    ],
+    "evaluate_test": true
+  },
+  "test_evaluated": true,
+  "seconds": 1015.2639970110031,
+  "limitations": [
+    "Group actual finish proxies label availability; validate SAP confirmation timestamps.",
+    "Completed eligible groups only; purged/unconfirmed rows excluded. No test targets in history.",
+    "Rolling uses prior completed weeks within tune/calibration; frozen excludes same evaluation period; train_only excludes every held-out label from all histories.",
+    "With split_manifest this is retrospective interpolation, not future forecasting; original chronological test excluded.",
+    "No new current-OT structure from retrospective snapshots; historical ops/order counts use eligible rows.",
+    "No explicit temporal fine-tuning stage: LSTM context is learned in global and specialist training.",
+    "Static and temporal features assume snapshot fields available when OT created.",
+    "No guaranteed correction of drift; all previous cutoffs are exploratory."
+  ]
+}

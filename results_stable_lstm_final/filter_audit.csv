@@ -1,0 +1,7 @@
+filter,before,remaining,removed
+confirmed,200485,156868,43617
+positive_actual_work,156868,155206,1662
+valid_execution_dates,155206,155206,0
+known_creation_before_execution,155206,134112,21094
+known_completion,134112,134112,0
+valid_team,134112,133565,547

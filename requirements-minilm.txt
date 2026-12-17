@@ -1,0 +1,6 @@
+-r requirements.txt
+# Tested compatibility family for Intel macOS Python 3.12.
+torch==2.2.2
+transformers==4.40.2
+sentence-transformers==2.7.0
+huggingface-hub>=0.20,<1
